@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LisWrite - Voice Notes</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-content">
+        <h1 class="app-title">LisWrite</h1>
+      </div>
+    </header>
+
+    <section class="microphone-section">
+      <div class="mic-instructions">
+        Tap the microphone to start listening. Tap again or press Stop to end.
+      </div>
+
+      <div class="mic-container">
+        <div class="mic-button-wrapper" id="micButton">
+
+    <div class="rotating-circle" id="rotatingCircle">
+          <div class="circle-background"></div>
+            <div class="circle-spinner"></div>
+          </div>
+
+        <div class="mic-button">
+            <i class='bx bx-microphone' id="microphoneIcon"></i>
+        </div>
+        </div>
+
+  <div class="controls-section">
+        <div class="button-group">
+          <button class="button start-button" id="startButton">Start</button>
+            <button class="button stop-button" id="stopButton">Stop</button>
+          </div>
+
+          <div class="status-text" id="statusText">Status: idle</div>
+          <div class="help-text">Tip: allow microphone permission when prompted</div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <div class="transcript-box">
+        <label for="transcriptArea" class="transcript-label">Live Transcript</label>
+        <textarea id="transcriptArea" class="transcript-textarea" placeholder="Speech will appear here..." rows="6"></textarea>
+
+        <div class="transcript-actions">
+          <div class="character-count" id="characterCount">0 characters</div>
+          <div class="action-buttons">
+            <button class="button" id="clearButton">Clear</button>
+            <button class="button save-button" id="saveButton">Save</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="notes-header">
+        <div class="notes-title">Saved Notes</div>
+        <div class="storage-info">localStorage</div>
+      </div>
+
+      <div class="notes-list" id="notesList">
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
